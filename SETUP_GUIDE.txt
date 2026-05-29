@@ -1,0 +1,45 @@
+"""
+Quick Setup and Usage Guide for Bus Booking System
+
+1. NAVIGATE TO BACKEND FOLDER:
+   cd backend
+
+2. INSTALL DEPENDENCIES:
+   pip install -r ../requirements.txt
+
+3. MIGRATE DATABASE:
+   python manage.py migrate
+
+4. CREATE SUPERUSER (Optional, for admin panel):
+   python manage.py createsuperuser
+
+5. POPULATE SAMPLE DATA (Optional):
+   python manage.py populate_db
+
+6. RUN DEVELOPMENT SERVER:
+   python manage.py runserver
+
+7. ACCESS THE APPLICATION:
+   - API: http://localhost:8000/api/v1/
+   - Admin: http://localhost:8000/admin/
+   - API Documentation: See README.md
+
+8. KEY API ENDPOINTS:
+   - GET /api/v1/buses/ - List buses
+   - GET /api/v1/routes/ - List routes
+   - GET /api/v1/schedules/ - List schedules
+   - POST /api/v1/bookings/ - Create booking
+   - POST /api/v1/payments/ - Create payment
+
+9. EXAMPLE WORKFLOW:
+   a) Create a route: POST /api/v1/routes/
+   b) Create a bus: POST /api/v1/buses/
+   c) Create a schedule: POST /api/v1/schedules/
+   d) Initialize seats: POST /api/v1/schedules/{id}/initialize_seats/
+   e) Create booking: POST /api/v1/bookings/
+   f) Process payment: POST /api/v1/payments/
+   g) Confirm booking: POST /api/v1/bookings/{id}/confirm/
+
+COMPLETE! The bus booking backend is ready to use.
+See README.md for detailed API documentation.
+"""
